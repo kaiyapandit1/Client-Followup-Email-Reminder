@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Jane Smith",
+    "email": "jane@acme.com",
+    "company": "Acme Corp"
+  },
+  {
+    "name": "John Doe",
+    "email": "john@contoso.com",
+    "company": "Contoso Ltd"
+  }
+]
